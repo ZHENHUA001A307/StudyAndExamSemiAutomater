@@ -1,0 +1,29 @@
+﻿An architectural style defines a {{c1::family of such systems}} in terms of a {{c1::pattern of structural organization}}，架构风格根据{{c1::结构组织模式}}定义了这样一个系统的家族；
+An architectural style defines a {{c1::vocabulary of components and connector types}} and a {{c1::set of constraints}} on how they can be combined，架构风格定义了组件和连接器类型的词汇，以及一组关于如何组合它们的约束；
+For many architectural styles, there may exist one or more {{c1::semantic models}} that specify how to determine a system's {{c1::overall properties}} from the properties of its parts，对于许多架构风格，可能存在一个或多个{{c1::语义模型}}，指定如何从部件的属性确定系统的{{c1::整体属性}}；
+The best-known examples of {{c1::pipe-and-filter architectures}} are {{c1::programs written in the UNIX shell}}， {{c1:: 管道-过滤器架构}}最著名的例子是 {{c1:: 用UNIX shell编写的程序}}；
+Architecture design specifies the {{c1::overall architecture}} and the {{c1::placement of software and hardware}} that will be used.，架构设计指定了将使用的{{c1::整体架构}}和{{c1::软硬件放置}}；
+Architecture design is a very complex process often left to {{c1::experienced architecture designers and consultants}}.，架构设计是一个非常复杂的过程，通常留给{{c1::经验丰富的架构设计师和顾问}}；
+The first step in architecture design is to {{c1::refine the nonfunctional requirements into more detailed requirements}} that are then employed to help select the architecture and software components.，架构设计的第一步是将{{c1::非功能需求细化为更详细的需求}}，然后用于帮助选择架构和软件组件；
+In a client-based architecture, one has to decide whether to use a {{c1::two-tier}}, {{c1::three-tier}}, or {{c1::n-tier architecture}}.，在基于客户端的架构中，必须决定使用{{c1::两层}}、{{c1::三层}}还是{{c1::多层架构}}；
+The four primary types of nonfunctional requirements in designing the architecture are {{c1::operational requirements}}, {{c1::performance requirements}}, {{c1::security requirements}}, and {{c1::cultural and political requirements}}.，设计架构时的四种主要非功能需求类型是{{c1::操作需求}}、{{c1::性能需求}}、{{c1::安全需求}}和{{c1::文化与政治需求}}；
+Operational requirements specify the {{c1::operating environment(s)}} in which the system must perform and how these may {{c1::change over time}}.，操作需求指定系统必须在其上执行的{{c1::操作环境}}以及这些环境可能如何{{c1::随时间变化}}；
+Performance requirements focus on nonfunctional requirements issues such as {{c1::response time}}, {{c1::capacity}}, and {{c1::reliability}}.，性能需求关注非功能需求问题，如{{c1::响应时间}}、{{c1::容量}}和{{c1::可靠性}}；
+Security requirements are the abilities to protect the information system from {{c1::disruption}} and {{c1::data loss}}, whether caused by an intentional act.，安全需求是保护信息系统免受{{c1::中断}}和{{c1::数据丢失}}的能力，无论是否由有意行为引起；
+Cultural and political requirements are specific to the {{c1::countries}} in which the system will be used.，文化与政治需求特定于系统将使用的{{c1::国家}}；
+An application architecture specifies the {{c1::technologies}} to be used to implement one or more information systems.，应用架构指定了用于实现一个或多个信息系统的{{c1::技术}}；
+An application architecture serves as an {{c1::outline}} for detailed design, construction, and implementation.，应用架构作为详细设计、构建和实现的{{c1::概要}}；
+Given the models and details, including {{c1::logical DFD}} and {{c1::ERD}}, we can distribute data and processes to create a general design of application architecture.，给定模型和细节，包括{{c1::逻辑DFD}}和{{c1::ERD}}，我们可以分布数据和过程以创建应用架构的一般设计；
+The application architecture design is normally constrained by {{c1::architecture standards}}, {{c1::project objectives}}, and the {{c1::feasibility of techniques used}}.，应用架构设计通常受{{c1::架构标准}}、{{c1::项目目标}}和{{c1::所用技术的可行性}}约束；
+The first physical DFD to be drawn is the {{c1::network architecture DFD}}.，第一个绘制的物理DFD是{{c1::网络架构DFD}}；
+The next step in application architecture design is to {{c1::distribute data stores to different processors}}.，应用架构设计的下一步是将{{c1::数据存储分布到不同的处理器}}；
+{{c1::Data partitioning}} and {{c1::replication}} are two types of distributed data which most RDBMSs support.，{{c1::数据分区}}和{{c1::复制}}是大多数RDBMS支持的两种分布式数据类型；
+When storing specific tables on different servers, we should {{c1::record each table as a data store on the physical DFD}} and {{c1::connect each to the appropriate server}}.，当在不同服务器上存储特定表时，我们应该{{c1::将每个表记录为物理DFD上的一个数据存储}}，并{{c1::将其连接到适当的服务器}}；
+Software architecture reconstruction is an {{c1::interpretive}}, {{c1::interactive}}, and {{c1::iterative}} process including many activities.，软件架构重建是一个{{c1::解释性}}、{{c1::交互式}}和{{c1::迭代}}的过程，包含许多活动；
+Information extraction involves {{c1::analyzing a system's existing design and implementation artifacts}} to {{c1::construct a model of it}}.，信息提取涉及{{c1::分析系统的现有设计和实现工件}}以{{c1::构建其模型}}；
+The result of information extraction is used to {{c1::construct a view of the system}}.，信息提取的结果用于{{c1::构建系统视图}}；
+The database construction activity {{c1::converts the elements and relations contained in the view into a standard format for storage in a database}}.，数据库构建活动{{c1::将视图中包含的元素和关系转换为标准格式，以存储在数据库中}}；
+The view fusion activity involves {{c1::defining and manipulating the information stored in the database}} to {{c1::reconcile, augment, and establish connections between the elements}}.，视图融合活动涉及{{c1::定义和操作存储在数据库中的信息}}，以{{c1::协调、增强和建立元素之间的连接}}；
+Reconstruction consists of two primary activities: {{c1::visualization and interaction}} and {{c1::pattern definition and recognition}}.，重建包括两个主要活动：{{c1::可视化与交互}}和{{c1::模式定义与识别}}；
+Visualization and interaction provides a mechanism for the user to {{c1::manipulate architectural elements}}.，可视化与交互为用户提供了{{c1::操作架构元素}}的机制；
+Pattern definition and recognition provides facilities for {{c1::architecture reconstruction}}.，模式定义与识别为{{c1::架构重建}}提供了设施；
